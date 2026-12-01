@@ -1,0 +1,11 @@
+order_id,order_date,region,category,product_name,units_sold,unit_price
+SL-201,2026-01-12,Karachi,Hardware,Barcode Scanner,4,85.00
+SL-202,2026-01-18,Lahore,Printers,Thermal Label Printer,2,150.00
+SL-203,2026-01-25,Islamabad,Supplies,Shipping Labels Roll,15,12.50
+SL-204,2026-02-04,Karachi,Devices,Inventory Handset,3,240.00
+SL-205,2026-02-14,Lahore,Hardware,Barcode Scanner,6,85.00
+SL-206,2026-02-22,Islamabad,Printers,Thermal Label Printer,1,150.00
+SL-207,2026-03-03,Karachi,Supplies,Shipping Labels Roll,20,12.50
+SL-208,2026-03-11,Lahore,Devices,Inventory Handset,12,240.00
+SL-209,2026-03-19,Islamabad,Hardware,Barcode Scanner,3,85.00
+SL-210,2026-03-27,Karachi,Printers,Thermal Label Printer,2,150.00
